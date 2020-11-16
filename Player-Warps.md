@@ -11,3 +11,5 @@ This plugin allows players to make personal warps and display them in a GUI. You
 ***
 Features:
 TO DO
+
+This wiki is still being worked on so please be patient :)
