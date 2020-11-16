@@ -11,6 +11,7 @@ This is a list of all permissions:
 * pwarp.manage - have full access to other people's warps, with ability to change their properties or remove them
 * pwarp.moneyprice - set the virtual money price of a warp
 * pwarp.movewarp - move a warp to a new location
+* pwarp.otherlimit.x - have a personal limit x represents a positive integer
 * pwarp.refreshrate - change the refresh rate of the gui
 * pwarp.rename - rename a warp
 * pwarp.safety - enable/disable warp safety
