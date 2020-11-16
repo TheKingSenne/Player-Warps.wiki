@@ -4,6 +4,7 @@ This is a list of all permissions:
 * pwarp.deleteall - delete all warps
 * pwarp.guiitem - change the top gui item
 * pwarp.hide - hide a warp from the gui
+* pwarp.hooks - see all the hooks of the plugin
 * pwarp.info - display general info about the plugin (settings)
 * pwarp.itemprice - set the item price of a warp
 * pwarp.listother - list warps owned by other players
@@ -18,4 +19,5 @@ This is a list of all permissions:
 * pwarp.separator - change the top and bottom row of gui items
 * pwarp.setdelay - change the teleport delay
 * pwarp.setlimit - change the default warp limit
+* pwarp.staffhelp - see staff commands in the help menu
 * pwarp.w2w - enable/disable world to world teleport
