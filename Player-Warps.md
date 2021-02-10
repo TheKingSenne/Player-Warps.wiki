@@ -10,6 +10,7 @@ This plugin allows players to make personal warps and display them in a GUI. You
 
 ***
 [Commands](https://github.com/TheKingSenne/Player-Warps/wiki/Commands)
+
 [Permissions](https://github.com/TheKingSenne/Player-Warps/wiki/Permissions)
 
 ***
