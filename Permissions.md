@@ -21,3 +21,5 @@ This is a list of all permissions:
 * pwarp.setlimit - change the default warp limit
 * pwarp.staffhelp - see staff commands in the help menu
 * pwarp.w2w - enable/disable world to world teleport
+* pwarp.setprivate - set warp to private
+* pwarp.setpublic - set warp to public
