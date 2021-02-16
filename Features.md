@@ -1,0 +1,32 @@
+# Features:
+- Charge players virtual money or items for setting a warp (custom items work as well)
+- Safe warps (warps can't be set or warped to in dangerous locations like air, lava, water, cobwebs and other trapping methods)
+- Ability to disable warp safety
+- A warp limit that can be customized per group
+- Non-case-sensitive warps
+- GUI warp list
+- Personal warp list
+- Good looking info command
+- Visitor counter (visitors of warp owner will be excluded)
+- Custom (colour-sensitive) lore for warps in the GUI
+- Custom item in GUI
+- Command to move a warp
+- GUI is sorted from the highest amount of visitors to the lowest
+- Make warps private or public and trust players to use them.
+- Custom warp icons for player warps
+- messages.yml file to have (colour sensitive) custom messages
+- A customisable teleport delay
+- An info.yml which contains placeholders and permissions
+- A world blacklist and the ability to list blacklisted worlds
+- Ability to change the separator and top item in the GUI
+- GriefPrevention support (can't set warps in untrusted claims)
+- Command to list someone's owned warps
+- Ability to enable/disable world to world teleporting
+- Rename warps
+- Works with world loader plugins
+- Hide warp from GUI
+- Staff has a separate help menu
+- Shorthand commands like /pws & /pwg (gui), /pww <warp> (warp)
+- Possibility to change the default privacy
+- Custom refresh rate for the GUI
+- Custom default warp limit
