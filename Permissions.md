@@ -1,6 +1,8 @@
 This is a list of all permissions:
 * All players are allowed to set warps, to use the GUI, to set and reset their lore, to adjust their warp icon, to use help and to use the list.
 * pwarp.blacklist - manage the world blacklist
+* pwarp.create - create a new warp (given by default)
+* pwwarp.delete - delete a warp (given by default)
 * pwarp.deleteall - delete all warps
 * pwarp.guiitem - change the top gui item
 * pwarp.hide - hide a warp from the gui
